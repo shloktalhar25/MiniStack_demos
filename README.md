@@ -1,3 +1,6 @@
+```
+this is the flow of project:
+
 FastAPI Upload
        ↓
     MinIO
@@ -7,7 +10,7 @@ FastAPI Upload
  Python Worker
        ↓
  PostgreSQL / DuckDB
-
+ ```
 
 1. write docker compose file for minio
 2. configure the minio. now we have local local s3 comaptible storrage
